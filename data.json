@@ -1,7 +1,517 @@
 {
-  "generatedAt": "2026-12-29T02:32:02.433Z",
+  "generatedAt": "2026-12-29T09:57:09.348Z",
   "count": 130,
   "items": [
+    {
+      "title": "אריה דרעי מגיב בחריפות לדברי גלי בהרב-מיארה: \"עד מתי תזרי חול בעיני הציבור?\"",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403539",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:50:49.000Z"
+    },
+    {
+      "title": "שחק מלוכלך הגרי",
+      "link": "https://www.ynet.co.il/news/article/hjctaxwmqg",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T09:40:37.000Z"
+    },
+    {
+      "title": "משרד הבריאות מזהיר מפני חומר להרזיה: שתי צעירות אושפזו",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403536",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:40:08.000Z"
+    },
+    {
+      "title": "שתי צעירות אושפזו אחרי שהזריקו חומר הרזיה שמשווק בטלגרם - משרד הבריאות מזהיר",
+      "link": "https://www.walla.co.il/news/israel/383968385",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T09:40:05.000Z"
+    },
+    {
+      "title": "תושב מזרח ירושלים חשוד בביצוע עבירות מין חמורות בבתו הקטינה",
+      "link": "https://www.walla.co.il/news/breaking-news/383968384",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T09:39:55.000Z"
+    },
+    {
+      "title": "אחרי שנים של פיקוד על הפגנות, בכיר המשטרה לשעבר נחרד: \"מעתיקים מפריז ומברלין\"",
+      "link": "https://www.maariv.co.il/news/law/article-1403535",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T09:36:58.000Z"
+    },
+    {
+      "title": "ויכוח עם נהג אוטובוס הסתיים ביידוי אבן ובניפוץ חלון",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403533",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:36:06.000Z"
+    },
+    {
+      "title": "במועצת בנימין טוענים: כ-180 כבשים נגנבו מחווה חקלאית במזרח בנימין",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403532",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:35:00.000Z"
+    },
+    {
+      "title": "הצונאמי הראשון מתקרב לממשלת איזנקוט: \"מתחיל להימאס להם\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1403529",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T09:29:17.000Z"
+    },
+    {
+      "title": "פועל בן כ-25 נהרג מפגיעת טרקטור בחורה",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403526",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:28:05.000Z"
+    },
+    {
+      "title": "פועל בן 25 נהרג מפגיעת טרקטור בחורה שבנגב",
+      "link": "https://www.walla.co.il/news/breaking-news/383968382",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T09:28:00.000Z"
+    },
+    {
+      "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה",
+      "link": "https://www.ynet.co.il/news/article/sjdipplz7x",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T09:24:47.000Z"
+    },
+    {
+      "title": "שתי נשים אושפזו לאחר שהזריקו חומר להרזיה המשווק באופן בלתי חוקי",
+      "link": "https://www.walla.co.il/news/breaking-news/383968381",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T09:24:20.000Z"
+    },
+    {
+      "title": "לא איראן ולא ונצואלה: הסיבה שטראמפ החליט לתקוף בקובה",
+      "link": "https://www.maariv.co.il/news/world/article-1403524",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T09:23:46.000Z"
+    },
+    {
+      "title": "הפצ\"ר מזהיר מפני התגברות הפשיעה הלאומנית ביו\"ש: \"תופעה חמורה ובזויה\"",
+      "link": "https://www.ynet.co.il/news/article/hyx8ckwgxe",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T09:20:53.000Z"
+    },
+    {
+      "title": "הציבור הערבי רוצה מחאה או השפעה?",
+      "link": "https://www.ynet.co.il/news/article/syuc00ewf7g",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T09:18:18.000Z"
+    },
+    {
+      "title": "המעטפה הגיעה ליעדה אחרי 59 שנה - ותכולתה רק העמיקה את התעלומה",
+      "link": "https://www.maariv.co.il/news/viral/article-1403522",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T09:14:04.000Z"
+    },
+    {
+      "title": "נקבע מותו של תינוק בן חודש שאותר מחוסר הכרה בבני ברק",
+      "link": "https://www.walla.co.il/news/breaking-news/383968377",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T09:12:25.000Z"
+    },
+    {
+      "title": "רשת חשבוניות פיקטיביות ב-190 מיליון שקל נחשפה ברמלה",
+      "link": "https://www.maariv.co.il/news/law/article-1403521",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T09:11:42.000Z"
+    },
+    {
+      "title": "מאות חרדים יתגייסו ביממה הקרובה: שיא בחטיבת החשמונאים - ודור מפקדים שצמח מבפנים | פרסום ראשון",
+      "link": "https://www.walla.co.il/news/israel/383968375",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T09:09:07.000Z"
+    },
+    {
+      "title": "רשות המים: מפלס הכנרת עלה ב-3 ס\"מ ביממה האחרונה",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403520",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T09:07:56.000Z"
+    },
+    {
+      "title": "מונגוליה הכתירה ילד בן 11 למנהיגה הרוחני בניגוד לעמדת סין",
+      "link": "https://www.walla.co.il/news/breaking-news/383968374",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T09:07:18.000Z"
+    },
+    {
+      "title": "עיצום כספי על בנק ישראל בשל הפרת חובת ייצוג הולם לאנשים עם מוגבלות",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403512",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T08:57:55.000Z"
+    },
+    {
+      "title": "הפצ\"ר על חוק הגיוס: \"כל הסדר חייב לתת ביטוי לצורכי צה\"ל\"",
+      "link": "https://www.walla.co.il/news/breaking-news/383968370",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T08:55:26.000Z"
+    },
+    {
+      "title": "רוכב אופניים חשמליים בן כ-40 נפצע בינוני מפגיעת אוטובוס בירושלים",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403510",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T08:53:48.000Z"
+    },
+    {
+      "title": "טראמפ משנה כיוון מול חיזבאללה: ההזדמנות החדשה של ישראל",
+      "link": "https://www.maariv.co.il/news/military/article-1403509",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:50:56.000Z"
+    },
+    {
+      "title": "היועמ\"שית קוראת \"לפעול בדחיפות\" נגד המהומות בהפגנות: \"'מוות לערבים' - הסתה מסוכנת\"",
+      "link": "https://www.ynet.co.il/news/article/bk68me11z7g",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T08:47:32.000Z"
+    },
+    {
+      "title": "היועמ\"שית: \"הפגיעה בביטחון האישי של הערבים - פוגעת בכולנו\"",
+      "link": "https://www.walla.co.il/news/breaking-news/383968366",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T08:44:35.000Z"
+    },
+    {
+      "title": "הדורס מקריית אתא שוחרר למעצר בית: \"מצבו הנפשי קשה מאוד\"",
+      "link": "https://www.ynet.co.il/news/article/rjapujzmmx",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T08:36:55.000Z"
+    },
+    {
+      "title": "מצבה בת 1,700 שנה אותרה בכניסה למחסן - ועליה צלב קרס",
+      "link": "https://www.maariv.co.il/news/viral/article-1403503",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:36:39.000Z"
+    },
+    {
+      "title": "היועמ\"שית נגד החוקים של הרפורמה המשפטית - \"אנטי דמוקרטיים\"",
+      "link": "https://www.maariv.co.il/news/law/article-1403476",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:28:27.000Z"
+    },
+    {
+      "title": "אישום: שני שב\"חים גנבו רכב וציוד בשווי יותר מ-100 אלף שקל ברמת גן",
+      "link": "https://www.walla.co.il/news/breaking-news/383968363",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T08:28:15.000Z"
+    },
+    {
+      "title": "התחקיר שחושף: חיזבאללה גייס עובדים ממערך הנשק הכימי של אסד",
+      "link": "https://www.maariv.co.il/news/world/article-1403501",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:27:15.000Z"
+    },
+    {
+      "title": "לא מוחמד ולא פאטמה: השינוי המפתיע שמתרחש בטורקיה",
+      "link": "https://www.maariv.co.il/news/world/article-1403502",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:25:52.000Z"
+    },
+    {
+      "title": "בהמשך לחשיפת \"מעריב\": תשעה חשודים נעצרו בטייבה",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403499",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T08:20:03.000Z"
+    },
+    {
+      "title": "בן 19 מרמלה נעצר בחשד לניסיון להפצת חשבוניות פיקטיביות",
+      "link": "https://www.walla.co.il/news/breaking-news/383968361",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T08:17:04.000Z"
+    },
+    {
+      "title": "המלחמה מגיעה לארמונות המלוכה? האיום החדש על סעודיה",
+      "link": "https://www.maariv.co.il/news/world/article-1403497",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:16:24.000Z"
+    },
+    {
+      "title": "לח\"כ מרע\"ם נמאס להמתין: \"אנחנו צריכים להיות בממשלה\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1403492",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T08:12:46.000Z"
+    },
+    {
+      "title": "נשיא העליון מתקשה למצוא חברים לוועדת החקירה ל-7/10",
+      "link": "https://www.ynet.co.il/news/article/hjh5c0gzqx",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T08:10:42.000Z"
+    },
+    {
+      "title": "מתחזה כרונית: בת 29 מיבנה חשודה שהשתמשה במספרי אשראי של לקוחותיה לצרכיה הפרטיים",
+      "link": "https://www.walla.co.il/news/israel/383968358",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T08:00:08.000Z"
+    },
+    {
+      "title": "ראשה התנתק מעמוד השדרה בתאונת דרכים - הרופאים נדהמו כששרדה",
+      "link": "https://www.maariv.co.il/news/viral/article-1403485",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:51:17.000Z"
+    },
+    {
+      "title": "העליון הכריע נגד שרה נתניהו: תביעת יאיר גולן תישאר בלוד",
+      "link": "https://www.maariv.co.il/news/law/article-1403484",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:44:06.000Z"
+    },
+    {
+      "title": "הצעת החוק של בנט: להכריז על קטאר כמדינת אויב",
+      "link": "https://www.ynet.co.il/news/article/rjvrcrlgme",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T07:44:05.000Z"
+    },
+    {
+      "title": "הסופר המצרי קבע: טורקיה לעולם לא תהפוך למעצמה - ארדואן ייכשל",
+      "link": "https://www.maariv.co.il/news/world/article-1403479",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:43:28.000Z"
+    },
+    {
+      "title": "תשעה חשודים נעצרו בחשד למעורבות בהפרות סדר בטייבה",
+      "link": "https://www.walla.co.il/news/breaking-news/383968352",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T07:35:32.000Z"
+    },
+    {
+      "title": "בת 29 ואחיה נעצרו בחשד להונאת לקוחות בענף התיירות",
+      "link": "https://www.walla.co.il/news/breaking-news/383968350",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T07:32:56.000Z"
+    },
+    {
+      "title": "יועז הנדל ועופר וינטר סיכמו על שיתוף פעולה למען המשרתים",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403480",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T07:27:21.000Z"
+    },
+    {
+      "title": "תושבת יבנה נעצרה בחשד שהונתה לקוחות בעשרות אלפי שקלים",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403478",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T07:23:43.000Z"
+    },
+    {
+      "title": "שכל את בנו ב-7 באוקטובר - וכונה \"תומך טרור\" בכנסת",
+      "link": "https://www.maariv.co.il/news/politics/article-1403477",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:19:56.000Z"
+    },
+    {
+      "title": "דיווח: חיזבאללה גייס עובדים לשעבר במערך הנשק הכימי של אסד",
+      "link": "https://www.walla.co.il/news/breaking-news/383968348",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T07:14:32.000Z"
+    },
+    {
+      "title": "פרסום ראשון: צפי לשיא בגיוס לוחמים חרדים לחטיבת חשמונאים",
+      "link": "https://www.walla.co.il/news/breaking-news/383968346",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T07:11:13.000Z"
+    },
+    {
+      "title": "בין הזיכרון לחיים החדשים: ההכרעה הכואבת בנחל עוז",
+      "link": "https://www.walla.co.il/news/israel/383968343",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T07:08:28.000Z"
+    },
+    {
+      "title": "\"חיזבאללה גייס את מומחי הנשק הכימי של אסד - והקים כוח צללים מתחת לרדאר\"",
+      "link": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T07:06:38.000Z"
+    },
+    {
+      "title": "אחרי יותר מ-70 שנה: מסעדת הראמן המיתולוגית נסגרת",
+      "link": "https://www.maariv.co.il/news/viral/article-1403474",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:04:58.000Z"
+    },
+    {
+      "title": "פנטהאוז יוקרתי הפך למפקדה: הצצה לקודש הקודשים של ארגון הפשע הבכיר",
+      "link": "https://www.maariv.co.il/news/law/article-1403471",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:02:52.000Z"
+    },
+    {
+      "title": "בשני ניסויים: טורקיה חושפת יכולת חדשה בטיל המפלצתי שלה",
+      "link": "https://www.maariv.co.il/news/world/article-1403468",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T07:01:45.000Z"
+    },
+    {
+      "title": "אבן הושלכה לעבר הרכבת הקלה בירושלים, נזק נגרם לשמשות",
+      "link": "https://www.walla.co.il/news/breaking-news/383968342",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T07:00:06.000Z"
+    },
+    {
+      "title": "צרפת בדרך לקריסה היסטורית? \"נהפוך למדינה שאינה קיימת עוד\"",
+      "link": "https://www.maariv.co.il/news/world/article-1403470",
+      "source": "מעריב",
+      "pubDate": "2026-12-29T06:58:28.000Z"
+    },
+    {
+      "title": "גם חבריו בלשכה נגד בכר: ״אני מתבייש באמירה״",
+      "link": "https://www.walla.co.il/sheva/israel/383968341",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T06:57:18.000Z"
+    },
+    {
+      "title": "דרום קוריאה אישרה את הרחבת פעילות חיל הים סמוך למצרי הורמוז",
+      "link": "https://www.walla.co.il/news/breaking-news/383968337",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T06:40:51.000Z"
+    },
+    {
+      "title": "בר, בריכה, חלונות ממוגנים ודלתות כספת בכניסה: פשיטה על ה\"מבצר\" של ארגון הפשע בכרי בנצרת | צפו",
+      "link": "https://www.walla.co.il/news/israel/383968335",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T06:32:48.000Z"
+    },
+    {
+      "title": "מבצע \"דין וחשבון\": הפנטהאוז שממנו נוהל ארגון הפשע \"בכרי\" נסגר בצו",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403466",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T06:28:19.000Z"
+    },
+    {
+      "title": "המשטרה סגרה פנטהאוז של ארגון הפשע בכרי",
+      "link": "https://www.walla.co.il/news/breaking-news/383968332",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T06:20:22.000Z"
+    },
+    {
+      "title": "הגשם יתחזק, סופות הרעמים יחזרו והחשש מהצפות נמשך | התחזית",
+      "link": "https://www.walla.co.il/news/israel/383968331",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T06:18:44.000Z"
+    },
+    {
+      "title": "בת 3 מכסה בחול את קבר אביה שנרצח ביריות: \"היא שואלת מתי הוא יחזור\"",
+      "link": "https://www.ynet.co.il/news/article/sk11bmtxgxx",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T06:13:06.000Z"
+    },
+    {
+      "title": "עם חלונות ממוגני ירי, ג'קוזי ובריכה: המשטרה סגרה את הפנטהאוז של בכרי",
+      "link": "https://www.ynet.co.il/news/article/byrwtpef7x",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T06:10:39.000Z"
+    },
+    {
+      "title": "גבר כבן 50 נהרג לאחר שככל הנראה נפצע בתאונת עבודה ברהט",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403461",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T06:05:08.000Z"
+    },
+    {
+      "title": "גבר כבן 50 נהרג ככל הנראה בתאונת עבודה בנגב",
+      "link": "https://www.walla.co.il/news/breaking-news/383968330",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T06:02:02.000Z"
+    },
+    {
+      "title": "מכלית הובלת גז קטארית נפגעה במצר הורמוז ע\"י גופים לא מזוהים",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403458",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:41:22.000Z"
+    },
+    {
+      "title": "\"טילים ונוצות\": למה הורדות המחיר בסופר לא מגיעות אליכם",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403455",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:31:36.000Z"
+    },
+    {
+      "title": "ימאי הודי נהרג בתקיפת כטב\"ם על ספינה",
+      "link": "https://www.walla.co.il/news/breaking-news/383968328",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T05:28:25.000Z"
+    },
+    {
+      "title": "רוסיה: תקפנו תשתיות נמל באוקראינה",
+      "link": "https://www.walla.co.il/news/breaking-news/383968326",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T05:16:13.000Z"
+    },
+    {
+      "title": "נתניהו גידל את המפלצת - ועכשיו היא משתוללת ברחובות",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403453",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:15:27.000Z"
+    },
+    {
+      "title": "הרמטכ\"ל זמיר מהלל את המהלך הדרמטי של צה״ל: \"זו לא אבולוציה אלא רבולוציה\"",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403452",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:12:27.000Z"
+    },
+    {
+      "title": "המקורבת למשפחת נתניהו חושפת מה ראתה מאחורי הקלעים: \"הלוואי עליי\"",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403451",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:11:07.000Z"
+    },
+    {
+      "title": "האי שכמעט הצית מלחמה גרעינית: מה ארה\"ב רוצה מקובה?",
+      "link": "https://www.ynet.co.il/news/article/sybdrwxg7e",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T05:08:20.000Z"
+    },
+    {
+      "title": "מחוץ לסטנדרט של ה-OECD, בפער גדול מאירופה: \"כיתות הסרדינים\" של ישראל",
+      "link": "https://www.ynet.co.il/news/article/yokra15004779",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T05:07:46.000Z"
+    },
+    {
+      "title": "גבר בן 31 נפצע באורח בינוני באירוע אלימות סמוך לצומת תל ערד",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403449",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T05:03:09.000Z"
+    },
+    {
+      "title": "שניים נפצעו באירוע ירי ביפו, המשטרה פתחה בחקירה - הרקע פלילי",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403447",
+      "source": "מעריב מבזקים",
+      "pubDate": "2026-12-29T04:41:46.000Z"
+    },
+    {
+      "title": "שני צעירים נפצעו באירוע ירי ביפו",
+      "link": "https://www.walla.co.il/news/breaking-news/383968325",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T04:40:59.000Z"
+    },
+    {
+      "title": "אחרי כמויות הגשם החריגות: יומיים של חורף עוד לפנינו | התחזית",
+      "link": "https://www.walla.co.il/news/breaking-news/383968324",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T04:21:35.000Z"
+    },
+    {
+      "title": "אחרי כמויות הגשם החריגות: יומיים של חורף עוד לפנינו | התחזית",
+      "link": "https://www.walla.co.il/news/israel/383968322",
+      "source": "וואלה חדשות",
+      "pubDate": "2026-12-29T04:01:28.000Z"
+    },
+    {
+      "title": "קר מהרגיל וחשש להצפות, הגשם יתחזק לקראת הערב | המכ\"ם - והשיאניות",
+      "link": "https://www.ynet.co.il/news/article/rj0wkremqe",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T03:25:57.000Z"
+    },
+    {
+      "title": "סין מגנה את הפעולה האמריקנית נגד קובה: \"משתמשת בכוח באופן שרירותי\"",
+      "link": "https://www.walla.co.il/news/breaking-news/383968323",
+      "source": "וואלה מבזקים",
+      "pubDate": "2026-12-29T03:06:53.000Z"
+    },
+    {
+      "title": "להיות פלסטיני במדינה היהודית: האתגר של ערביי ישראל",
+      "link": "https://www.ynet.co.il/news/theheadline/article/zj2qc94vj",
+      "source": "Ynet",
+      "pubDate": "2026-12-29T03:00:00.000Z"
+    },
     {
       "title": "תימן: לפחות 15 נהרגו בתקיפה סעודית בעיר מוח'ה",
       "link": "https://www.walla.co.il/news/breaking-news/383968321",
@@ -15,40 +525,16 @@
       "pubDate": "2026-12-29T00:24:49.000Z"
     },
     {
-      "title": "צבא ארה\"ב השמיד כלי שיט איראני בלתי מאויש במצר הורמוז",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403441",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-29T00:21:17.000Z"
-    },
-    {
-      "title": "בעקבות התקיפה: אמריקן איירליינס משעה את טיסותיה לקובה",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403440",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-29T00:19:41.000Z"
-    },
-    {
       "title": "סנטקום: ארה״ב השמידה כלי שיט בלתי מאויש איראני במצר הורמוז",
       "link": "https://www.walla.co.il/news/breaking-news/383968316",
       "source": "וואלה מבזקים",
       "pubDate": "2026-12-28T23:36:07.000Z"
     },
     {
-      "title": "עד 60 מ\"מ בחוף הדרומי בחצי יממה: הגשם יתחזק, אלה השיאניות | התחזית לערב השנה החדשה",
-      "link": "https://www.ynet.co.il/news/article/rj0wkremqe",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T23:18:39.000Z"
-    },
-    {
       "title": "הביקורת על טראמפ בקונגרס ושאלת האיום הישיר: \"נשק מסוכן בקובה? אין שום ראיה\"",
       "link": "https://www.ynet.co.il/news/article/syl00fsxf7l",
       "source": "Ynet",
       "pubDate": "2026-12-28T23:13:09.000Z"
-    },
-    {
-      "title": "בעקבות תקרית ביטחונית: הושעו זמנית טיסות לנמל התעופה במיאמי",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403439",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T22:59:11.000Z"
     },
     {
       "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
@@ -81,12 +567,6 @@
       "pubDate": "2026-12-28T22:08:24.000Z"
     },
     {
-      "title": "הכנסת אישרה: מירי רגב, יעקב ברדוגו ולימור סון הר מלך יכהנו כסגני היו\"ר",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403437",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T22:08:07.000Z"
-    },
-    {
       "title": "סוגרים חשבון",
       "link": "https://www.ynet.co.il/news/article/yokra15004862",
       "source": "Ynet",
@@ -105,22 +585,10 @@
       "pubDate": "2026-12-28T22:04:00.000Z"
     },
     {
-      "title": "סדרת הפיצוצים המסתורית בביירות: חיזבאללה חושד במוסד הישראלי | דיווח",
-      "link": "https://www.maariv.co.il/news/world/article-1403436",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T22:02:30.000Z"
-    },
-    {
       "title": "זהו זמן איראן",
       "link": "https://www.ynet.co.il/news/article/yokra15004869",
       "source": "Ynet",
       "pubDate": "2026-12-28T22:02:00.000Z"
-    },
-    {
-      "title": "\"כיתות הסרדינים\" בבתי הספר - ומחיר הצפיפות: \"שחיקה מואצת, מורים עוזבים\"",
-      "link": "https://www.ynet.co.il/news/article/yokra15004779",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T22:00:00.000Z"
     },
     {
       "title": "דיווח: מכלית נפגעה מטיל או מקליע לא מזוהה במצר הורמוז",
@@ -129,40 +597,10 @@
       "pubDate": "2026-12-28T21:50:59.000Z"
     },
     {
-      "title": "בנט השתלח במליאה: \"גם סרבנות וגם השתמטות - שניים במחיר אחד\" | צפו",
-      "link": "https://www.maariv.co.il/news/politics/article-1403435",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T21:47:10.000Z"
-    },
-    {
-      "title": "מזג האוויר: אלו האזורים בהם עשויים להיות הצפות",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403434",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T21:32:33.000Z"
-    },
-    {
-      "title": "מקרה חריג של כלבת: 24 אנשים הופכנו לטיפול רפואי",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403433",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T21:31:50.000Z"
-    },
-    {
-      "title": "\"איפה יגאל שלנו?\": כוכב הרשת דניס צ'רקוב נעצר בחשד לאיומים על אחמד טיבי",
-      "link": "https://www.maariv.co.il/news/law/article-1403431",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T21:22:17.000Z"
-    },
-    {
       "title": "גור כלבים אובחן כחולה בכלבת בהוד השרון: 24 בני אדם הופנו לקבלת טיפול",
       "link": "https://www.walla.co.il/news/breaking-news/383968311",
       "source": "וואלה מבזקים",
       "pubDate": "2026-12-28T21:20:46.000Z"
-    },
-    {
-      "title": "טראמפ חותר לפסגה ישראלית-סורית: החרמון על הפרק",
-      "link": "https://www.maariv.co.il/news/politics/article-1403430",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T21:15:43.000Z"
     },
     {
       "title": "כמה זה עולה לנו: החגיגה הנורבגית בכנסת, המספרים - והציטוטים מהארכיון",
@@ -183,28 +621,10 @@
       "pubDate": "2026-12-28T20:35:44.000Z"
     },
     {
-      "title": "העיתונאי שמעון וילנאי הלך לעולמו בגיל 81",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403422",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T20:26:50.000Z"
-    },
-    {
-      "title": "הח\"כ שכבר אמר \"לא\" לאיזנקוט מאמין שהוא לא לבד: \"הם באו בשביל זה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1403421",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T20:25:08.000Z"
-    },
-    {
       "title": "\"השגחה עליונה\": הם קראו לבנם על שם אריאל - וירדן ביבס חילץ אותם מהבוץ | תיעוד",
       "link": "https://www.ynet.co.il/news/article/r13asexz7e",
       "source": "Ynet",
       "pubDate": "2026-12-28T20:24:11.000Z"
-    },
-    {
-      "title": "שומר וג'פריז נגד טראמפ: \"לא הוצגה כל ראיה המצדיקה את התקיפה בקובה\"",
-      "link": "https://www.walla.co.il/news/breaking-news/383968304",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T20:14:25.000Z"
     },
     {
       "title": "נער ערבי בילה עם חבריו בת\"א - וסיים עם שיניים שבורות ומעצר: \"לא ידע על הפגנה\"",
@@ -219,40 +639,10 @@
       "pubDate": "2026-12-28T19:59:32.000Z"
     },
     {
-      "title": "החלל התת-קרקעי שנחשף בשומרון - וההערכה במערכת הביטחון",
-      "link": "https://www.maariv.co.il/news/military/article-1403409",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T19:58:55.000Z"
-    },
-    {
-      "title": "אורי פפר עבר ניתוח חירום ושיתף במסר מבית החולים",
-      "link": "https://www.walla.co.il/news/breaking-news/383968302",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T19:46:45.000Z"
-    },
-    {
-      "title": "הרמטכ\"ל שנתניהו רצה לנבחרת החלומות בליכוד עשוי לחרוץ את דינו",
-      "link": "https://www.maariv.co.il/news/politics/article-1403406",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T19:32:54.000Z"
-    },
-    {
       "title": "אף תיק הסתה לגזענות לא הגיע לפרקליטות: \"המשטרה לא האח הגדול\"",
       "link": "https://www.ynet.co.il/news/article/s1onkxgzqx",
       "source": "Ynet",
       "pubDate": "2026-12-28T19:27:45.000Z"
-    },
-    {
-      "title": "יאיר גולן: בן גביר עיכב מינויים של קצינים שסירבו להפגין לו נאמנות אישית",
-      "link": "https://www.walla.co.il/news/breaking-news/383968300",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T19:26:49.000Z"
-    },
-    {
-      "title": "שעות אחרי התקיפה בקובה – בקונגרס דורשים להדיח את טראמפ",
-      "link": "https://www.maariv.co.il/news/world/article-1403398",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T19:20:13.000Z"
     },
     {
       "title": "אנשי איזנקוט ביקרו בבלפור; נתניהו מציב דרישה חדשה לפינוי המעון בירושלים",
@@ -261,118 +651,10 @@
       "pubDate": "2026-12-28T19:11:02.000Z"
     },
     {
-      "title": "כוכב רשת מוכר נעצר בחשד לאיומים על אחמד טיבי",
-      "link": "https://www.ynet.co.il/news/article/h1fvzngzqx",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T19:10:24.000Z"
-    },
-    {
-      "title": "בן גביר הקפיא, גולן מפשיר: צמרת המשטרה מגיעה ללשכתו",
-      "link": "https://www.maariv.co.il/news/law/article-1403397",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T18:59:19.000Z"
-    },
-    {
-      "title": "בת 80 נהרגה מפגיעת אוטובוס בבת ים",
-      "link": "https://www.ynet.co.il/news/article/r19c6xgf7e",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T18:56:00.000Z"
-    },
-    {
-      "title": "דניס צ'רקוב נעצר בחשד לאיומים והסתה נגד ח\"כ אחמד טיבי",
-      "link": "https://www.walla.co.il/news/breaking-news/383968295",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:54:23.000Z"
-    },
-    {
-      "title": "פרשת השחיתות בראש העין: 50 אלף שקל במזומן ו-22 חודשי מאסר",
-      "link": "https://www.maariv.co.il/news/law/article-1403379",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T18:45:10.000Z"
-    },
-    {
-      "title": "נקבע מותה של בת ה-80 שנפגעה מאוטובוס בבת ים",
-      "link": "https://www.walla.co.il/news/breaking-news/383968292",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:44:30.000Z"
-    },
-    {
-      "title": "זלנסקי: רוסיה מתכוננת למתקפות נרחבות נוספות על תשתיות באוקראינה",
-      "link": "https://www.walla.co.il/news/breaking-news/383968290",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:40:16.000Z"
-    },
-    {
-      "title": "החוק שנשקל בבית הנבחרים החדש: גם נתניהו ושריו לשעבר עשויים להיחשף לסנקציות",
-      "link": "https://www.ynet.co.il/news/article/sjxk5zggxg",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T18:38:05.000Z"
-    },
-    {
-      "title": "טראמפ תקף את מקרון בעקבות התנגדותו לתקיפה בקובה",
-      "link": "https://www.walla.co.il/news/breaking-news/383968288",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:25:47.000Z"
-    },
-    {
-      "title": "גולן מגבש מדיניות חדשה לטיפול המשטרה במחאות, זו הבהרת היועמ\"ש במשרדו",
-      "link": "https://www.ynet.co.il/news/article/r1gagflfql",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T18:19:42.000Z"
-    },
-    {
-      "title": "ישראל ביתנו במוקד: הצעת החוק שעלולה להביך את הקואליציה מגיעה למליאה | פרסום ראשון",
-      "link": "https://www.maariv.co.il/news/politics/article-1403375",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T18:07:27.000Z"
-    },
-    {
-      "title": "אלוירה קוליחמן תיכנס לכנסת במקום סגן שר הביטחון חמד עמאר",
-      "link": "https://www.walla.co.il/news/breaking-news/383968286",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:05:44.000Z"
-    },
-    {
-      "title": "פוטין מודה: \"ירינו בטעות טיל על פינלנד, סליחה\"",
-      "link": "https://www.ynet.co.il/news/article/byqptzxmmx",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T18:05:43.000Z"
-    },
-    {
-      "title": "חלל תת-קרקעי ובו חשד להימצאות תחמושת אותר בכפר פלסטיני",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403380",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T18:00:27.000Z"
-    },
-    {
-      "title": "צה\"ל חוקר חלל תת-קרקעי שאותר בכפר פלסטיני בשומרון",
-      "link": "https://www.walla.co.il/news/breaking-news/383968285",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:00:06.000Z"
-    },
-    {
-      "title": "עשרות מפגינים בירוחם בדרישה להתפטרותה של ח\"כ טל אוחנה",
-      "link": "https://www.walla.co.il/news/breaking-news/383968283",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T18:00:00.000Z"
-    },
-    {
       "title": "מקרי הסרטן בבית הספר בהרצליה: ראש העיר הודיע על פתיחת חקירה של משרד הבריאות",
       "link": "https://www.walla.co.il/news/israel/383968284",
       "source": "וואלה חדשות",
       "pubDate": "2026-12-28T17:55:15.000Z"
-    },
-    {
-      "title": "ראש עיריית ניו יורק גינה את התקיפה בקובה: \"העם האמריקני לא רוצה עוד מלחמה\"",
-      "link": "https://www.walla.co.il/news/breaking-news/383968282",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T17:54:39.000Z"
-    },
-    {
-      "title": "טרור, פשיעה לאומנית וכלי אחד ביד: מה מחכה לבר כליפא בפיקוד המרכז",
-      "link": "https://www.ynet.co.il/news/article/hkbpitjg7e",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T17:45:38.000Z"
     },
     {
       "title": "\"אם היית יהודי, הייתי אומר לך ללכת לבדוק מזוזות\": משפחת הנגד הדרוזי טוענת לגזענות בצה\"ל",
@@ -381,118 +663,10 @@
       "pubDate": "2026-12-28T17:44:45.000Z"
     },
     {
-      "title": "\"גלי, הכנסת היא לא החצר הפרטית שלך\": בן גביר יוצא להגנת ח\"כ טלי גוטליב",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403373",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T17:40:47.000Z"
-    },
-    {
-      "title": "\"מיארה רודפת הימין. התגעגעת אלי?\": התגובה של גוטליב לכתב האישום",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403371",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T17:38:03.000Z"
-    },
-    {
-      "title": "הקבינט המדיני-ביטחוני יתכנס ביום רביעי",
-      "link": "https://www.walla.co.il/news/breaking-news/383968279",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T17:35:54.000Z"
-    },
-    {
-      "title": "שוברת עוד תקרה: אישה ראשונה בראש חיל התותחנים",
-      "link": "https://www.maariv.co.il/news/military/article-1403369",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T17:34:51.000Z"
-    },
-    {
-      "title": "דרמה במערכת הפוליטית: טלי גוטליב ספגה מכה קשה - \"לא תטילי עלי אימה\"",
-      "link": "https://www.maariv.co.il/news/law/article-1403360",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T17:27:54.000Z"
-    },
-    {
-      "title": "בן גביר מאיים לאחר החלטת היועמ\"שית: \"מה שראיתם עד עכשיו - משחק ילדים\"",
-      "link": "https://www.walla.co.il/news/breaking-news/383968277",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T17:23:55.000Z"
-    },
-    {
-      "title": "גדי איזנקוט מזהיר לראשונה מאז שנכנס לתפקיד: דרמה גדולה עשויה לקרות בקרוב",
-      "link": "https://www.maariv.co.il/news/politics/article-1403365",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T17:16:10.000Z"
-    },
-    {
-      "title": "נהג חולץ מרכב מסחרי שהתנגש במשאית המובילה בלוני גז בשומרון",
-      "link": "https://www.walla.co.il/news/breaking-news/383968276",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T17:11:32.000Z"
-    },
-    {
-      "title": "הורים זעמו - והרשת החרדית לא תנהל את הצהרונים החילוניים בערד",
-      "link": "https://www.ynet.co.il/news/article/byarbzezme",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T17:06:26.000Z"
-    },
-    {
-      "title": "ארדואן מכין לישראל מלכודת מסוכנת - מבלי לירות כדור אחד | עמית יגור",
-      "link": "https://www.maariv.co.il/news/opinions/article-1403356",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T17:02:42.000Z"
-    },
-    {
-      "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתבקש חסינות שוב",
-      "link": "https://www.ynet.co.il/news/article/rjiuxzlfxe",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T16:58:06.000Z"
-    },
-    {
-      "title": "איתמר בן גביר ימונה ליו\"ר הוועדה לזכויות הילד בכנסת",
-      "link": "https://www.walla.co.il/news/breaking-news/383968272",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:58:05.000Z"
-    },
-    {
-      "title": "היועמ\"שית מגישה מחדש את האישום נגד טלי גוטליב",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403359",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:54:20.000Z"
-    },
-    {
-      "title": "מליאת הכנסת דחתה את הצעות אי האמון של האופוזיציה",
-      "link": "https://www.walla.co.il/news/breaking-news/383968270",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:52:17.000Z"
-    },
-    {
-      "title": "היועמ\"שית מודיעה רשמית: יוגש כתב אישום נגד טלי גוטליב",
-      "link": "https://www.walla.co.il/news/breaking-news/383968269",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:50:17.000Z"
-    },
-    {
-      "title": "אליסף פרץ נפגש עם איזנקוט בלשכתו בכנסת",
-      "link": "https://www.walla.co.il/news/breaking-news/383968268",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:45:05.000Z"
-    },
-    {
       "title": "הפכו את ההחלטה: הוקפאה הריסת הבתים שנפגעו בטבח בניר עוז",
       "link": "https://www.walla.co.il/news/israel/383968267",
       "source": "וואלה חדשות",
       "pubDate": "2026-12-28T16:43:44.000Z"
-    },
-    {
-      "title": "שנים אחרי שהולידה את תיק 4000: הפרשה שמביכה את הפרקליטות מקבלת תפנית",
-      "link": "https://www.maariv.co.il/news/law/article-1403355",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T16:43:29.000Z"
-    },
-    {
-      "title": "הרמטכ\"ל משיק מהפכה בצה\"ל - ומזהיר מהצד השני שלה: \"הזדמנות גם לאויב\"",
-      "link": "https://www.maariv.co.il/news/military/article-1403348",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T16:41:55.000Z"
     },
     {
       "title": "הגשם לא עוצר: עשרות מ\"מ בתוך שעות, וחשש מהצפות בהמשך | התחזית",
@@ -507,142 +681,16 @@
       "pubDate": "2026-12-28T16:35:56.000Z"
     },
     {
-      "title": "מזכ״ל האו״ם מגנה את התקיפה האמריקנית בקובה: ״הפרה של החוק הבינלאומי״",
-      "link": "https://www.walla.co.il/news/breaking-news/383968263",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:34:23.000Z"
-    },
-    {
-      "title": "לקראת ביקור שר החוץ בארה\"ב: לפיד נפגש עם השגריר האמריקאי האקבי",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403352",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:30:34.000Z"
-    },
-    {
-      "title": "צה\"ל חנך את הזרוע החדשה: היעד - מיליון רחפנים ועשרות אלפי רובוטים בשדה הקרב",
-      "link": "https://www.ynet.co.il/news/article/s1mk7wem7g",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T16:29:31.000Z"
-    },
-    {
-      "title": "בן גביר בישיבת סיעתו: \"נמשיך להגיע ולחסום את איילון\"",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403351",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:26:47.000Z"
-    },
-    {
-      "title": "שלוש מחלקות, במקום אחד: השינוי של סניף בנק הפועלים בתל אביב",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403349",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:22:58.000Z"
-    },
-    {
-      "title": "לפיד נפגש עם שגריר ארה\"ב לראשונה מאז כניסתו לתפקיד",
-      "link": "https://www.walla.co.il/news/breaking-news/383968259",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T16:12:21.000Z"
-    },
-    {
-      "title": "עבודה מהקמפוס: הבית החדש של הסטודנטים העצמאים באוני' תל אביב",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403344",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:11:40.000Z"
-    },
-    {
-      "title": "הדרמה במשפחת ברקוביץ': \"אבא שלי, נהיו לו צמרמורות\"",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403341",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:05:00.000Z"
-    },
-    {
-      "title": "איזנקוט מזהיר: \"אנחנו יכולים להימצא מול אתגרים ביטחוניים לא פשוטים גם בתקופה הקרובה\"",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403340",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T16:00:52.000Z"
-    },
-    {
-      "title": "האתגר של ראש אכ\"א החדש: למלא את השורות בלי לאבד את מי שכבר בפנים",
-      "link": "https://www.ynet.co.il/news/article/bkkrf1lgxx",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T15:58:40.000Z"
-    },
-    {
-      "title": "איזנקוט מזהיר: \"האויב מזהה את השסע כנקודת התורפה המרכזית שלנו\"",
-      "link": "https://www.walla.co.il/news/breaking-news/383968254",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T15:50:57.000Z"
-    },
-    {
-      "title": "אמבולנס בכל 46 שניות: זינוק של 15% בתוך שנה",
-      "link": "https://www.maariv.co.il/news/israel/article-1403333",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T15:48:17.000Z"
-    },
-    {
-      "title": "קובה \"מנתקת יחסים\" עם ארה\"ב, טראמפ מאיים בעוד מתקפה \"הרסנית ומוחצת\"",
-      "link": "https://www.ynet.co.il/news/article/rk6cebemmx",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T15:46:37.000Z"
-    },
-    {
-      "title": "הולכת רגל בת 70 נפצעה קשה מפגיעת אוטובוס בבת ים",
-      "link": "https://www.walla.co.il/news/breaking-news/383968252",
-      "source": "וואלה מבזקים",
-      "pubDate": "2026-12-28T15:45:22.000Z"
-    },
-    {
-      "title": "הולכת רגל בת 70 נפגעה מאוטובוס בבת ים - מצבה קשה",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403336",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T15:42:33.000Z"
-    },
-    {
-      "title": "הווידוי המטריד של טראמפ אחרי התקיפה בקובה: \"הופתענו\"",
-      "link": "https://www.maariv.co.il/news/world/article-1403334",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T15:38:53.000Z"
-    },
-    {
-      "title": "צעדי החירום שמגבש משרד החינוך במאבק בהתעללות בפעוטות: \"לא נשלים עם זה\"",
-      "link": "https://www.ynet.co.il/news/article/bkxvtjyz7x",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T15:31:28.000Z"
-    },
-    {
-      "title": "כדי לא לשלם מס רכישה, תושב בני ברק דיווח על עסקאות פיקטיביות",
-      "link": "https://www.maariv.co.il/news/law/article-1403329",
-      "source": "מעריב",
-      "pubDate": "2026-12-28T15:18:11.000Z"
-    },
-    {
-      "title": "\"דילמה בין קשה - לקשה מנשוא\": בוטלה ההחלטה להרוס את \"בתי העדות\" בניר עוז",
-      "link": "https://www.ynet.co.il/news/article/s1vhpcyz7g",
-      "source": "Ynet",
-      "pubDate": "2026-12-28T15:16:14.000Z"
-    },
-    {
       "title": "אלפי שריפות, נזק צפוי של מיליארדים ורק 29 פקחי שטח: משבר הפסולת בישראל",
       "link": "https://www.walla.co.il/news/israel/383968244",
       "source": "וואלה חדשות",
       "pubDate": "2026-12-28T15:04:21.000Z"
     },
     {
-      "title": "טראמפ על התקיפות בקובה: \"הצלחה מוחלטת בכל היבט, ביצוע ללא רבב\"",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403323",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T14:55:22.000Z"
-    },
-    {
       "title": "״ז**נו למישהו את הווסט״: הפוסט המפתיע של הצעירה מנתניה אחרי הפגנת הימין - שהוביל לחקירה",
       "link": "https://www.walla.co.il/news/israel/383968235",
       "source": "וואלה חדשות",
       "pubDate": "2026-12-28T14:30:59.000Z"
-    },
-    {
-      "title": "חמישה פצועים, בהם שניים בינוני בתאונה בכביש 505 ליד פצאל",
-      "link": "https://www.maariv.co.il/breaking-news/article-1403299",
-      "source": "מעריב מבזקים",
-      "pubDate": "2026-12-28T14:01:14.000Z"
     },
     {
       "title": "שינויים בפעילות ובמדיניות שב\"כ - במוקד דיוני הצוות לבחינת ההסתה שהובילה לאלימות מפגיני הימין",
@@ -733,54 +781,6 @@
       "link": "https://www.walla.co.il/sheva/israel/383968149",
       "source": "וואלה חדשות",
       "pubDate": "2026-12-28T09:08:31.000Z"
-    },
-    {
-      "title": "מזהים את התכשיטים? המשטרה קוראת לתושבים להגיע לתחנה",
-      "link": "https://www.walla.co.il/sheva/israel/383968143",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T08:45:17.000Z"
-    },
-    {
-      "title": "שני רעולי פנים, מסעדה וילד בן 9: תיעוד רגעי הירי הדרמטי בצפון",
-      "link": "https://www.walla.co.il/news/israel/383968136",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T08:14:16.000Z"
-    },
-    {
-      "title": "פרסום ראשון: שוברים רמזור או עוקרים תמרור בהפגנה? תביעה אזרחית בדרך - גם נגד ההורים",
-      "link": "https://www.walla.co.il/news/israel/383968127",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T07:45:32.000Z"
-    },
-    {
-      "title": "יותר ממחצית המתפרעים קטינים: המשטרה מזהירה - גם תיק סגור עלול לרדוף אתכם",
-      "link": "https://www.walla.co.il/news/israel/383968119",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T06:35:17.000Z"
-    },
-    {
-      "title": "האב התנגד לקשר - הצעיר הגיע באישון לילה והעלה את רכבו באש",
-      "link": "https://www.walla.co.il/news/israel/383968117",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T05:58:15.000Z"
-    },
-    {
-      "title": "ארי היה חולה בבית - ואז הגננת ביקשה ממנו לרדת למטה",
-      "link": "https://www.walla.co.il/news/israel/383968102",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T05:42:47.000Z"
-    },
-    {
-      "title": "\"אהבה לא יודעת למות\": האם ששכלה שניים מילדיה פגשה לראשונה את נכדתה",
-      "link": "https://www.walla.co.il/news/israel/383968100",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T05:32:52.000Z"
-    },
-    {
-      "title": "מתכננים לצאת מהבית? כדאי שתתעדכנו בתחזית",
-      "link": "https://www.walla.co.il/news/israel/383968110",
-      "source": "וואלה חדשות",
-      "pubDate": "2026-12-28T03:50:00.000Z"
     }
   ]
 }
